@@ -1,2 +1,4 @@
 # My_learning_log
 Capture every progress of the learning journey
+
+Dec 13: signed up for Hugging Face Agents course, finished Unit 0
