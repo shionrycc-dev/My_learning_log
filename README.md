@@ -7,3 +7,4 @@ Dec 18: Finished "What are LLMs and messages system" section
 Dec 19: Finished step 3: Study tools and action alongside full mark for quiz 2
 Dec 21: Finished the agent cycle
 Dec 23: Pass the final agent cert quiz with perfect score
+Dec 24: Built my first ever ml project
