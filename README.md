@@ -8,3 +8,4 @@ Dec 19: Finished step 3: Study tools and action alongside full mark for quiz 2
 Dec 21: Finished the agent cycle
 Dec 23: Pass the final agent cert quiz with perfect score
 Dec 24: Built my first ever ml project
+Dec 30: Join the titanic from kaggle and got a score of 0.7751 for my prediction.(Helped by the course). Built a mini RAG bot.
